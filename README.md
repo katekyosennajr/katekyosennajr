@@ -16,8 +16,7 @@ Tech Stack & Tools
 ---
 
 Featured Projects
-- [QA Automation Playwright Saucedemo](https://github.com/katekyosennajr/qa-automation-playwright-saucedemo) – Automation testing dengan Playwright (HTML)
-- [QA Automation Portfolio](https://github.com/katekyosennajr/qa-automation-portfolio) – Showcase automation project (HTML)
+
 - [Job Board](https://github.com/katekyosennajr/job-board) – Job listing app (Vue)
 
 ---
